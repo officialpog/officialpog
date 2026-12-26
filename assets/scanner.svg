@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 130" font-family="Consolas, Menlo, monospace">
+<style>
+.flow{stroke-dasharray:140 1780;animation:flow 4s linear infinite}
+.pulse{animation:pulse 1.4s ease-in-out infinite}
+.scan{animation:scan 3.5s linear infinite}
+.bit{animation:pulse 2s steps(2) infinite}
+@keyframes flow{to{stroke-dashoffset:-1920}}
+@keyframes pulse{50%{opacity:.15}}
+@keyframes scan{from{transform:translateX(-160px)}to{transform:translateX(850px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><linearGradient id="beam"><stop offset="0" stop-color="#00f0ff" stop-opacity="0"/><stop offset=".5" stop-color="#00f0ff" stop-opacity=".16"/><stop offset="1" stop-color="#00f0ff" stop-opacity="0"/></linearGradient>
+<clipPath id="card"><rect x="4" y="4" width="842" height="122" rx="10"/></clipPath></defs>
+<rect x="4" y="4" width="842" height="122" rx="10" fill="#0b1224" stroke="#00f0ff" stroke-opacity=".3"/>
+<g clip-path="url(#card)"><rect class="scan" width="160" height="130" fill="url(#beam)"/></g>
+<rect class="flow" x="4" y="4" width="842" height="122" rx="10" fill="none" stroke="#00f0ff" stroke-width="2.5"/>
+<path d="M20 36V20H36M814 110H830V94" fill="none" stroke="#00f0ff" stroke-width="2"/>
+<text x="40" y="46" font-size="22" font-weight="bold" fill="#f8fafc">&gt; MR. ROBOT SCANNER</text>
+<text x="40" y="76" font-size="15" fill="#94a3b8">Web security scanner with PDF reports</text>
+<text x="40" y="104" font-size="14" fill="#00f0ff">[ FastAPI · Nmap · Nuclei · PostgreSQL ]</text>
+<circle class="pulse" cx="728" cy="40" r="5" fill="#00f0ff"/>
+<text x="742" y="45" font-size="14" fill="#00f0ff">LIVE</text>
+<g font-size="11" fill="#00f0ff" fill-opacity=".45">
+<text class="bit" x="700" y="72">01001101 0110</text>
+<text class="bit" x="700" y="88" style="animation-delay:1s">11010010 1011</text>
+</g>
+</svg>

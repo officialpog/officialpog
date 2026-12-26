@@ -11,11 +11,11 @@ I work across cybersecurity and digital forensics through CTFs and security labs
 
 ## 🚀 Projects
 
-| Project | What it is | Built with |
-|---|---|---|
-| [MR. ROBOT Scanner](https://mr-robot-scanner.vercel.app/) | Web security scanner with PDF reports | FastAPI, Nmap, Nuclei, PostgreSQL |
-| [Portfolio](https://github.com/officialpog/My-Portfolio) | My site, with a built-in terminal | React, TypeScript, Tailwind CSS |
-| SQLite Mobile Forensics | Lab analysis of browser and chat databases | SQLite |
+<p align="center"><a href="https://mr-robot-scanner.vercel.app/"><img src="assets/scanner.svg" width="100%" alt="MR. ROBOT SCANNER" /></a></p>
+
+<p align="center"><a href="https://github.com/officialpog/My-Portfolio"><img src="assets/portfolio.svg" width="100%" alt="CYBER PORTFOLIO" /></a></p>
+
+<p align="center"><img src="assets/forensics.svg" width="100%" alt="SQLITE FORENSICS" /></p>
 
 ## 🧪 Hands-on Practice
 
