@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Robert Emanuel, cybersecurity student at the University of Dodoma" />
+  <img src="assets/banner.svg" width="100%" alt="Robert Emanuel, cybersecurity and digital forensics" />
 </p>
 
 <p align="center">
@@ -7,7 +7,7 @@
   <a href="mailto:robertemmny@gmail.com">Email</a>
 </p>
 
-Third-year Cybersecurity and Digital Forensics Engineering student at the University of Dodoma, graduating 2028. I learn through CTFs and security labs, understanding how vulnerabilities work so I can defend against them.
+I work across cybersecurity and digital forensics through CTFs and security labs, understanding how vulnerabilities work so I can defend against them.
 
 ## 🚀 Projects
 
@@ -33,7 +33,7 @@ Burp Suite · Wireshark · Nmap · Metasploit · SQLmap
 
 **Platforms:** TryHackMe · Hack The Box · PortSwigger Academy
 
-## 📚 Currently Learning
+## 📚 Currently Exploring
 
 Advanced web exploitation · Windows privilege escalation · Active Directory · Malware analysis · Network engineering
 

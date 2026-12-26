@@ -24,10 +24,10 @@
   <circle cx="46" cy="46" r="5" fill="#f43f5e"/><circle cx="64" cy="46" r="5" fill="#f59e0b"/><circle cx="82" cy="46" r="5" fill="#10b981"/>
   <text x="46" y="98" font-size="36" font-weight="bold" fill="url(#name)">ROBERT EMANUEL</text>
   <g font-size="15" fill="#cbd5e1">
-    <text x="46" y="134">$ whoami: cybersecurity student</text>
+    <text x="46" y="134">$ whoami: cybersecurity and forensics</text>
     <text x="46" y="160">$ focus: forensics | web security</text>
-    <text x="46" y="186">$ base: University of Dodoma, TZ</text>
-    <text x="46" y="212" fill="#10b981">$ status: open to internships</text>
+    <text x="46" y="186">$ base: Dodoma, Tanzania</text>
+    <text x="46" y="212" fill="#10b981">$ status: open to security work</text>
   </g>
   <g clip-path="url(#panel)" fill="#0b1224">
     <rect class="cover" x="44" y="120" width="498" height="20"/>
