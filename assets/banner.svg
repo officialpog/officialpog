@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 260" font-family="Consolas, Menlo, monospace">
+  <style>
+    .cover { animation: type 1.2s steps(36) forwards; }
+    .l2 { animation-delay: 1.3s; } .l3 { animation-delay: 2.6s; } .l4 { animation-delay: 3.9s; }
+    .cursor { animation: blink 1s steps(1) infinite; }
+    .sweep { animation: spin 4s linear infinite; }
+    .blip { animation: blink 2s ease-in-out infinite; }
+    .b2 { animation-delay: .7s; } .b3 { animation-delay: 1.4s; }
+    .scan { animation: scan 5s linear infinite; }
+    @keyframes type { to { transform: translateX(498px); } }
+    @keyframes blink { 50% { opacity: 0; } }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    @keyframes scan { to { transform: translateY(258px); } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .cover { display: none; } }
+  </style>
+  <defs>
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#94a3b8" stroke-opacity=".09"/></pattern>
+    <linearGradient id="name" x1="0" x2="1"><stop offset="0" stop-color="#00f0ff"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient>
+    <clipPath id="panel"><rect x="25" y="25" width="518" height="210"/></clipPath>
+  </defs>
+  <rect width="850" height="260" rx="14" fill="#020617"/>
+  <rect width="850" height="260" rx="14" fill="url(#grid)"/>
+  <rect x="24" y="24" width="520" height="212" rx="10" fill="#0b1224" stroke="#00f0ff" stroke-opacity=".3"/>
+  <circle cx="46" cy="46" r="5" fill="#f43f5e"/><circle cx="64" cy="46" r="5" fill="#f59e0b"/><circle cx="82" cy="46" r="5" fill="#10b981"/>
+  <text x="46" y="98" font-size="36" font-weight="bold" fill="url(#name)">ROBERT EMANUEL</text>
+  <g font-size="15" fill="#cbd5e1">
+    <text x="46" y="134">$ whoami: cybersecurity student</text>
+    <text x="46" y="160">$ focus: forensics | web security</text>
+    <text x="46" y="186">$ base: University of Dodoma, TZ</text>
+    <text x="46" y="212" fill="#10b981">$ status: open to internships</text>
+  </g>
+  <g clip-path="url(#panel)" fill="#0b1224">
+    <rect class="cover" x="44" y="120" width="498" height="20"/>
+    <rect class="cover l2" x="44" y="146" width="498" height="20"/>
+    <rect class="cover l3" x="44" y="172" width="498" height="20"/>
+    <rect class="cover l4" x="44" y="198" width="498" height="20"/>
+  </g>
+  <rect class="cursor" x="320" y="200" width="9" height="15" fill="#00f0ff"/>
+  <g transform="translate(695 130)">
+    <g fill="none" stroke="#00f0ff" stroke-opacity=".35"><circle r="35"/><circle r="68"/><circle r="102"/><path d="M-102 0H102M0-102V102"/></g>
+    <g class="sweep"><path d="M0 0V-102A102 102 0 0 1 72-72Z" fill="#00f0ff" fill-opacity=".18"/><path d="M0 0L72-72" stroke="#00f0ff" stroke-width="2"/></g>
+    <circle class="blip" cx="40" cy="-30" r="4" fill="#10b981"/>
+    <circle class="blip b2" cx="-52" cy="20" r="4" fill="#f59e0b"/>
+    <circle class="blip b3" cx="15" cy="62" r="4" fill="#f43f5e"/>
+  </g>
+  <rect class="scan" width="850" height="2" fill="#00f0ff" fill-opacity=".25"/>
+</svg>
