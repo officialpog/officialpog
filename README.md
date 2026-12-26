@@ -25,11 +25,21 @@ I work across cybersecurity and digital forensics through CTFs and security labs
 
 ## ⚙️ Tools
 
-<p>
-  <img src="https://skillicons.dev/icons?i=cpp,python,bash,js,ts,react,php,linux,git,docker,mysql" alt="C++, Python, Bash, JavaScript, TypeScript, React, PHP, Linux, Git, Docker, MySQL" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=arch,kali,linux,bash,git,github,docker&theme=dark" alt="Arch Linux, Kali Linux, Linux, Bash, Git, GitHub, Docker" />
 </p>
 
-Burp Suite · Wireshark · Nmap · Metasploit · SQLmap
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cpp,python,js,ts,react,php,mysql&theme=dark" alt="C++, Python, JavaScript, TypeScript, React, PHP, MySQL" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Burp_Suite-0b1224?style=for-the-badge&logo=burpsuite&logoColor=00F0FF" alt="Burp Suite" />
+  <img src="https://img.shields.io/badge/Wireshark-0b1224?style=for-the-badge&logo=wireshark&logoColor=00F0FF" alt="Wireshark" />
+  <img src="https://img.shields.io/badge/Metasploit-0b1224?style=for-the-badge&logo=metasploit&logoColor=00F0FF" alt="Metasploit" />
+  <img src="https://img.shields.io/badge/Nmap-0b1224?style=for-the-badge" alt="Nmap" />
+  <img src="https://img.shields.io/badge/SQLmap-0b1224?style=for-the-badge" alt="SQLmap" />
+</p>
 
 **Platforms:** TryHackMe · Hack The Box · PortSwigger Academy
 
